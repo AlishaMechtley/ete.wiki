@@ -12,3 +12,4 @@
 |Horizontal Gene Transfer viz      |                |   |   |   |
 |Tree search module                | Alisha         |   |   |   |
 |Support for quoted node names     | Alan           |   |   | Old pull request pending. Require performance tests  |
+|Multi panel layout                | Emmanuel Noutahi  |   |   |   |
