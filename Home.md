@@ -4,7 +4,7 @@
 # Work Plan and open branches
 
 
-|Task                              |Main Responsable|branch|Issues|Comments|
+|Feature                           |Main Responsable|branch|Issues|Comments|
 |---                               |---             |---|---|---|
 |Windows compatibility (ete-build) |                |   |   |   |
 |Improve SVG compatibility         | Alex?          |   |   |   |
